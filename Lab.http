@@ -1,0 +1,11 @@
+@Lab_HostAddress = http://localhost:5031
+
+GET {{Lab_HostAddress}}/todos/
+Accept: application/json
+
+###
+
+GET {{Lab_HostAddress}}/todos/1
+Accept: application/json
+
+###
